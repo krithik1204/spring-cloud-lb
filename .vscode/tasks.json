@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build-spring-lb",
+			"type": "shell",
+			"command": "mvn clean install",
+			"isBackground": false,
+			"problemMatcher": [
+				"$maven-compile"
+			]
+		},
+		{
+			"label": "build-spring-lb",
+			"type": "shell",
+			"command": "mvn clean install",
+			"isBackground": false,
+			"problemMatcher": [
+				"$maven-compile"
+			]
+		}
+	]
+}
